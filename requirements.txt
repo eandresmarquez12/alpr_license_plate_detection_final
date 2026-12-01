@@ -1,0 +1,9 @@
+ultralytics
+torch
+opencv-python
+matplotlib
+pandas
+numpy
+kagglehub
+gradio
+PyYAML
