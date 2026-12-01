@@ -1,0 +1,7 @@
+path: /content/license_plate_final_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+- license_plate

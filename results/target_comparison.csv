@@ -1,0 +1,4 @@
+Metric,Target,Measured,Unit,Met
+Precision,80,99.87219848860096,%,True
+mAP@50,70,100.0,%,True
+Mean latency,100,16.492935200003938,ms,True
