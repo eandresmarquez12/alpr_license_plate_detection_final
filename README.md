@@ -1,10 +1,10 @@
 
 # License Plate Detection and Cropping Using YOLOv8
 
-## ITAI 1378 – Computer Vision and AI
+## ITAI 1378 – Computer Vision 
 
 **Final Group Capstone Project | Fall 2026**  
-**Houston Community College**  
+**Houston City College**  
 **Project Tier: Tier 1 – Core**
 
 ## 1. Team Members
