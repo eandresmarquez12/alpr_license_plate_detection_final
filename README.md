@@ -264,7 +264,8 @@ The notebook is designed primarily for Google Colab and may require path adjustm
 
 - [Final Project GitHub Repository](https://github.com/eandresmarquez12/alpr_license_plate_detection_final)
 - [Demo Video – YouTube](https://youtu.be/IL7_vn3KBw4)
-- [Final Presentation Slides](docs/presentation.pdf)
+- [Final Presentation – PowerPoint](docs/FP_VisionSquad_ITAI1378.pptx)
+- [Final Presentation – PDF](docs/Final_Capstone.pdf)
 - [Final Technical Report](docs/Final_Technical_Report_ITAI1378.pdf)
 - [Original Midterm Proposal](docs/proposal.pdf)
 - [AI Usage Log](docs/AI_usage_log.md)
