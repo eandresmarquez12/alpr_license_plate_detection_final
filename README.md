@@ -262,12 +262,15 @@ The notebook is designed primarily for Google Colab and may require path adjustm
 
 ## 15. Project Documentation
 
-- [Original Midterm Proposal](docs/proposal.pdf)
+- [Final Project GitHub Repository](https://github.com/eandresmarquez12/alpr_license_plate_detection_final)
+- [Demo Video – YouTube](https://youtu.be/IL7_vn3KBw4)
+- [Final Presentation Slides](docs/presentation.pdf)
 - [Final Technical Report](docs/Final_Technical_Report_ITAI1378.pdf)
-- [Final Presentation](docs/Final_Capstone.pdf)
+- [Original Midterm Proposal](docs/proposal.pdf)
 - [AI Usage Log](docs/AI_usage_log.md)
 - [Project Notebook](notebooks/Final_Project_ITAI1378.ipynb)
 - [Original Blueprint Repository](https://github.com/eandresmarquez12/alpr_license_plate_detection)
+- [GitHub Profile](https://github.com/eandresmarquez12)
 
 ## 16. AI Assistance
 
